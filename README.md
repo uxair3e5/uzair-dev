@@ -2,7 +2,7 @@
 
 Personal portfolio site showcasing experience as a Full Stack Software Engineer specializing in React and Node.js. Highlights work in healthcare systems, API development, and AI-integrated web applications.
 
-**Live site:** [Add your deployed URL here, e.g. https://uzair-dev.vercel.app]
+**Live site:** [https://uzair-dev.vercel.app](https://uzair-dev.vercel.app)
 
 ---
 
